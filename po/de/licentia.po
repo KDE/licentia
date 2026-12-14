@@ -5,20 +5,21 @@
 # SPDX-FileCopyrightText: 2024 Johannes Obermayr <johannesobermayr@gmx.de>
 # SPDX-FileCopyrightText: 2025 Flori G <Renner03@protonmail.com>
 # SPDX-FileCopyrightText: 2026 Alexander Becker <alex-at-kde-l10n-de@freenet.de>
+# SPDX-FileCopyrightText: 2026 Philipp Kiemle <l10n.daphipz@fastmail.de>
 msgid ""
 msgstr ""
 "Project-Id-Version: licentia\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:54+0000\n"
-"PO-Revision-Date: 2026-05-13 17:58+0200\n"
-"Last-Translator: Alexander Becker <alex-at-kde-l10n-de@freenet.de>\n"
+"PO-Revision-Date: 2026-12-09 20:24+0100\n"
+"Last-Translator: Philipp Kiemle <l10n.daphipz@fastmail.de>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 26.04.0\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: src/license.cpp:89
 #, kde-format
@@ -75,6 +76,8 @@ msgstr "Patentverwendung"
 msgid ""
 "The licensed provides and express grant of patent rights from contributors."
 msgstr ""
+"Die Lizenz sieht eine ausdrückliche Übertragung von Patentrechten durch die "
+"Mitwirkenden vor."
 
 #: src/license.cpp:123
 #, kde-format
@@ -136,7 +139,7 @@ msgstr ""
 #: src/license.cpp:148
 #, kde-format
 msgid "Same license (library)"
-msgstr ""
+msgstr "Gleiche Lizenz (Bibliothek)"
 
 #: src/license.cpp:149
 #, kde-format
@@ -146,6 +149,11 @@ msgid ""
 "or this condition may not apply to works that use the licensed material as a "
 "library."
 msgstr ""
+"Änderungen müssen bei der Verbreitung des lizenzierten Materials unter "
+"derselben Lizenz veröffentlicht werden. In einigen Fällen kann eine ähnliche "
+"oder verwandte Lizenz verwendet werden, oder diese Bedingung gilt "
+"möglicherweise nicht für Werke, die das lizenzierte Material als Bibliothek "
+"verwenden."
 
 #: src/license.cpp:153
 #, kde-format
@@ -198,6 +206,9 @@ msgid ""
 "though licenses without such a statement probably do not grant any implicit "
 "trademark rights."
 msgstr ""
+"In dieser Lizenz wird ausdrücklich darauf hingewiesen, dass sie KEINE "
+"Markenrechte gewährt, auch wenn Lizenzen ohne einen solchen Hinweis "
+"wahrscheinlich ebenfalls keine stillschweigenden Markenrechte gewähren."
 
 #: src/license.cpp:183
 #, kde-format
@@ -205,6 +216,8 @@ msgid ""
 "This license explicitly states that it does NOT grant any rights in the "
 "patents of contributors."
 msgstr ""
+"In dieser Lizenz wird ausdrücklich darauf hingewiesen, dass sie KEINE Rechte "
+"an den Patenten der Mitwirkenden gewährt."
 
 #: src/license.cpp:193
 #, kde-format
@@ -212,6 +225,9 @@ msgid ""
 "For REUSE compliance, copy the text of the license into a file named %1.txt, "
 "it must be placed in the LICENSES/ directory in the root of your source code."
 msgstr ""
+"Um die REUSE-Richtlinien einzuhalten, kopieren Sie den Lizenztext in eine "
+"Datei mit dem Namen %1.txt. Diese muss im Verzeichnis LICENSES/ im "
+"Stammverzeichnis Ihres Quellcodes abgelegt werden."
 
 #: src/license.cpp:196
 #, kde-format
@@ -221,6 +237,10 @@ msgid ""
 "contains explicit copyright and patent grants and reserves trademark rights "
 "in the author."
 msgstr ""
+"Die „Academic Free License“ ist eine Variante der „Open Software License“, "
+"die keine Offenlegung des Quellcodes abgeleiteter Werke vorschreibt. Sie "
+"enthält ausdrückliche Urheberrechts- und Patentgewährungen und behält die "
+"Markenrechte beim Urheber vor."
 
 #: src/license.cpp:197
 #, kde-format
@@ -230,6 +250,11 @@ msgid ""
 "licensed under AFL 3.0 must also include the notice \"Licensed under the "
 "Academic Free License version 3.0\" adjacent to the copyright notice."
 msgstr ""
+"Erstellen Sie eine Textdatei (in der Regel mit dem Namen „LICENSE“ oder "
+"„LICENSE.txt“) im Stammverzeichnis Ihres Quellcodes und kopieren Sie den "
+"Text der Lizenz in diese Datei. Dateien, die unter der AFL 3.0 lizenziert "
+"sind, müssen außerdem den Hinweis „Licensed under the Academic Free License "
+"version 3.0“ direkt neben dem Copyright-Vermerk enthalten."
 
 #: src/license.cpp:199
 #, kde-format
@@ -239,6 +264,10 @@ msgid ""
 "Licensed works, modifications, and larger works may be distributed under "
 "different terms and without source code."
 msgstr ""
+"Eine permissive Lizenz, deren wichtigste Bedingungen die Beibehaltung von "
+"Urheberrechts- und Lizenzhinweisen vorschreiben. Die Mitwirkenden gewähren "
+"ausdrücklich Patentrechte. Lizenzierte Werke, Modifikationen und abgeleitete "
+"Werke dürfen unter anderen Bedingungen und ohne Quellcode verbreitet werden."
 
 #: src/license.cpp:200 src/license.cpp:218 src/license.cpp:221
 #: src/license.cpp:230 src/license.cpp:233 src/license.cpp:239
@@ -248,6 +277,9 @@ msgid ""
 "Create a text file (typically named LICENSE or LICENSE.txt) in the root of "
 "your source code and copy the text of the license into the file."
 msgstr ""
+"Erstellen Sie eine Textdatei (in der Regel mit dem Namen „LICENSE“ oder "
+"„LICENSE.txt“) im Stammverzeichnis Ihres Quellcodes und kopieren Sie den "
+"Text der Lizenz in diese Datei."
 
 #: src/license.cpp:202
 #, kde-format
@@ -257,6 +289,10 @@ msgid ""
 "include the copyright notice, license text, or disclaimer in either source "
 "or binary forms."
 msgstr ""
+"Die BSD-Zero-Clause-Lizenz geht über die BSD-2-Clause-Lizenz hinaus und "
+"gewährt Ihnen uneingeschränkte Freiheit bei der Nutzung der Software, ohne "
+"dass Sie verpflichtet sind, den Urheberrechtsvermerk, den Lizenztext oder "
+"den Haftungsausschluss in der Quell- oder Binärform anzugeben."
 
 #: src/license.cpp:203
 #, kde-format
@@ -270,6 +306,11 @@ msgid ""
 "copyright holders. You may take the additional step of removing the "
 "copyright notice."
 msgstr ""
+"Erstellen Sie eine Textdatei (in der Regel mit dem Namen „LICENSE“ oder "
+"„LICENSE.txt“) im Stammverzeichnis Ihres Quellcodes und kopieren Sie den "
+"Text der Lizenz in diese Datei. Ersetzen Sie [year] durch das aktuelle Jahr "
+"und [fullname] durch den Namen (oder die Namen) der Urheberrechtsinhaber. "
+"Optional können Sie den Urheberrechtsvermerk entfernen."
 
 #: src/license.cpp:205
 #, kde-format
@@ -277,6 +318,9 @@ msgid ""
 "A permissive license that comes in two variants, the BSD 2-Clause and BSD 3-"
 "Clause. Both have very minute differences to the MIT license."
 msgstr ""
+"Eine permissive Lizenz, die in zwei Varianten vorliegt: der BSD-2-Clause-"
+"Lizenz und der BSD-3-Clause-Lizenz. Beide weisen nur sehr geringfügige "
+"Unterschiede zur MIT-Lizenz auf."
 
 #: src/license.cpp:206 src/license.cpp:209 src/license.cpp:212
 #: src/license.cpp:248
@@ -290,6 +334,10 @@ msgid ""
 "[year] with the current year and [fullname] with the name (or names) of the "
 "copyright holders."
 msgstr ""
+"Erstellen Sie eine Textdatei (in der Regel mit dem Namen „LICENSE“ oder "
+"„LICENSE.txt“) im Stammverzeichnis Ihres Quellcodes und kopieren Sie den "
+"Text der Lizenz in diese Datei. Ersetzen Sie [year] durch das aktuelle Jahr "
+"und [fullname] durch den Namen (oder die Namen) der Urheberrechtsinhaber."
 
 #: src/license.cpp:208
 #, kde-format
@@ -298,6 +346,10 @@ msgid ""
 "clause that prohibits others from using the name of the project or its "
 "contributors to promote derived products without written consent."
 msgstr ""
+"Eine permissive Lizenz, die der BSD-2-Clause-Lizenz ähnelt, jedoch eine "
+"dritte Klausel enthält, die es anderen untersagt, den Namen des Projekts "
+"oder seiner Mitwirkenden ohne schriftliche Zustimmung zur Werbung für "
+"abgeleitete Produkte zu verwenden."
 
 #: src/license.cpp:211
 #, kde-format
@@ -305,6 +357,8 @@ msgid ""
 "A variant of the BSD 3-Clause License that explicitly does not grant any "
 "patent rights."
 msgstr ""
+"Eine Variante der BSD-3-Clause-Lizenz, die ausdrücklich keine Patentrechte "
+"gewährt."
 
 #: src/license.cpp:214
 #, kde-format
@@ -313,6 +367,9 @@ msgid ""
 "\"advertising clause\" that requires an acknowledgment of the original "
 "source in all advertising material."
 msgstr ""
+"Eine permissive Lizenz, die der BSD-3-Klausel-Lizenz ähnelt, jedoch eine "
+"„Werbeklausel“ enthält, die vorschreibt, dass in allen Werbematerialien auf "
+"die ursprüngliche Quelle hingewiesen werden muss."
 
 #: src/license.cpp:215
 #, kde-format
@@ -326,6 +383,12 @@ msgid ""
 "copyright holders. Replace [project] with the project organization, if any, "
 "that sponsors this work."
 msgstr ""
+"Erstellen Sie eine Textdatei (in der Regel mit dem Namen „LICENSE“ oder "
+"„LICENSE.txt“) im Stammverzeichnis Ihres Quellcodes und kopieren Sie den "
+"Text der Lizenz in diese Datei. Ersetzen Sie [year] durch das aktuelle Jahr "
+"und [fullname] durch den Namen (oder die Namen) der Urheberrechtsinhaber. "
+"Ersetzen Sie [project] durch die Projektorganisation, falls vorhanden, die "
+"diese Arbeit fördert."
 
 #: src/license.cpp:217
 #, kde-format
@@ -335,6 +398,11 @@ msgid ""
 "modifications, and larger works may be distributed under different terms and "
 "without source code."
 msgstr ""
+"Eine einfache, permissive Lizenz, die lediglich die Beibehaltung der "
+"Urheberrechts- und Lizenzhinweise bei der Weitergabe des Quellcodes (nicht "
+"jedoch der Binärdateien) vorschreibt. Lizenzierte Werke, Modifikationen und "
+"abgeleitete Werke dürfen unter anderen Bedingungen und ohne Quellcode "
+"weitergegeben werden."
 
 #: src/license.cpp:220
 #, kde-format
@@ -345,6 +413,13 @@ msgid ""
 "reach. As with the Unlicense and typical software licenses, CC0 disclaims "
 "warranties. CC0 is very similar to the Unlicense."
 msgstr ""
+"Mit der Creative-Commons-CC0-Public-Domain-Dedication verzichten Sie auf "
+"alle Urheberrechte an einem von Ihnen geschaffenen Werk und überführen es in "
+"die weltweite Public Domain. Nutzen Sie CC0, um vollständig auf "
+"Urheberrechte zu verzichten und sicherzustellen, dass Ihr Werk eine "
+"möglichst große Reichweite erhält. Wie bei der Unlicense und typischen "
+"Softwarelizenzen schließt CC0 jegliche Gewährleistung aus. CC0 ist der "
+"Unlicense sehr ähnlich."
 
 #: src/license.cpp:223
 #, kde-format
@@ -354,6 +429,10 @@ msgid ""
 "license for Open Access scientific publications. Not recommended for "
 "software."
 msgstr ""
+"Erlaubt nahezu jede Nutzung, sofern eine Quellenangabe und ein Lizenzhinweis "
+"angegeben werden. Wird häufig für Medieninhalte und Lehrmaterialien "
+"verwendet. Die gängigste Lizenz für wissenschaftliche Open-Access-"
+"Publikationen. Für Software nicht empfohlen."
 
 #: src/license.cpp:224 src/license.cpp:227
 #, kde-format
@@ -363,6 +442,11 @@ msgid ""
 "acceptable to solely supply a link to a copy of the license, usually to the "
 "canonical URL for the license."
 msgstr ""
+"Erstellen Sie eine Textdatei (in der Regel mit dem Namen „LICENSE“ oder "
+"„LICENSE.txt“) im Stammverzeichnis Ihres Quellcodes und kopieren Sie den "
+"Text der Lizenz in diese Datei. Es ist auch zulässig, lediglich einen Link "
+"zu einer Kopie der Lizenz anzugeben, in der Regel zur kanonischen URL der "
+"Lizenz."
 
 #: src/license.cpp:226
 #, kde-format
@@ -372,6 +456,11 @@ msgid ""
 "educational materials. A previous version is the default license for "
 "Wikipedia and other Wikimedia projects. Not recommended for software."
 msgstr ""
+"Ähnlich wie CC-BY-4.0, verlangt jedoch, dass abgeleitete Werke unter "
+"derselben oder einer ähnlichen, kompatiblen Lizenz verbreitet werden. Wird "
+"häufig für Medieninhalte und Lehrmaterialien verwendet. Eine frühere Version "
+"ist die Standardlizenz für Wikipedia und andere Wikimedia-Projekte. Für "
+"Software nicht empfohlen."
 
 #: src/license.cpp:229
 #, kde-format
@@ -381,6 +470,10 @@ msgid ""
 "and the ability for linked works to use other licenses, including commercial "
 "ones."
 msgstr ""
+"Diese wirtschaftsfreundliche Copyleft-Lizenz ermöglicht die kommerzielle "
+"Lizenzierung von Binärdateien, gewährt eine moderne, gebührenfreie "
+"Patentlizenz und lässt zu, dass verknüpfte Werke andere Lizenzen, "
+"einschließlich kommerzieller Lizenzen, verwenden."
 
 #: src/license.cpp:232
 #, kde-format
@@ -390,6 +483,11 @@ msgid ""
 "the work must be made available under the same license. There are multiple "
 "variants of the GNU GPL, each with different requirements."
 msgstr ""
+"Die GNU GPL ist die am weitesten verbreitete Lizenz für freie Software und "
+"enthält strenge Copyleft-Bestimmungen. Bei der Verbreitung abgeleiteter "
+"Werke muss der Quellcode des Werks unter derselben Lizenz zur Verfügung "
+"gestellt werden. Es gibt mehrere Varianten der GNU GPL, die jeweils "
+"unterschiedliche Anforderungen stellen."
 
 #: src/license.cpp:235
 #, kde-format
@@ -400,6 +498,13 @@ msgid ""
 "Copyright and license notices must be preserved. Contributors provide an "
 "express grant of patent rights."
 msgstr ""
+"Die Rechte im Rahmen dieser strengen Copyleft-Lizenz sind an die Bedingung "
+"geknüpft, dass der vollständige Quellcode der lizenzierten Werke und aller "
+"Änderungen – einschließlich größerer Werke, die ein lizenziertes Werk "
+"verwenden – unter derselben Lizenz zur Verfügung gestellt wird. "
+"Urheberrechts- und Lizenzhinweise müssen beibehalten werden. Die "
+"Mitwirkenden gewähren ausdrücklich eine Einwilligung zur Nutzung ihrer "
+"Patentrechte."
 
 #: src/license.cpp:236
 #, kde-format
@@ -407,6 +512,9 @@ msgid ""
 "Create a text file (typically named COPYING, as per GNU conventions) in the "
 "root of your source code and copy the text of the license into the file."
 msgstr ""
+"Erstellen Sie eine Textdatei (gemäß den GNU-Konventionen üblicherweise mit "
+"dem Namen „COPYING“) im Stammverzeichnis Ihres Quellcodes und kopieren Sie "
+"den Text der Lizenz in diese Datei."
 
 #: src/license.cpp:238
 #, kde-format
@@ -416,6 +524,11 @@ msgid ""
 "not fall under this restriction. There are two commonly used versions of the "
 "GNU LGPL."
 msgstr ""
+"Die GNU LGPL, die in erster Linie für Softwarebibliotheken verwendet wird, "
+"schreibt vor, dass abgeleitete Werke unter derselben Lizenz lizenziert "
+"werden müssen; Werke, die lediglich eine Verknüpfung zu ihr herstellen, "
+"unterliegen dieser Einschränkung jedoch nicht. Es gibt zwei häufig "
+"verwendete Versionen der GNU LGPL."
 
 #: src/license.cpp:241
 #, kde-format
@@ -428,6 +541,14 @@ msgid ""
 "work may be distributed under different terms and without source code for "
 "the larger work."
 msgstr ""
+"Die Rechte im Rahmen dieser Copyleft-Lizenz sind an die Bedingung geknüpft, "
+"dass der vollständige Quellcode der lizenzierten Werke und deren "
+"Modifikationen unter derselben Lizenz oder der GNU GPLv3 zur Verfügung "
+"gestellt wird. Urheberrechts- und Lizenzhinweise müssen beibehalten werden. "
+"Die Mitwirkenden gewähren ausdrücklich eine Einwilligung zur Nutzung ihrer "
+"Patentrechte. Ein größeres Werk, das das lizenzierte Werk über von diesem "
+"bereitgestellte Schnittstellen nutzt, darf jedoch unter anderen Bedingungen "
+"und ohne Quellcode für das größere Werk verbreitet werden."
 
 #: src/license.cpp:242
 #, kde-format
@@ -436,6 +557,10 @@ msgid ""
 "Follow the instructions to apply the GNU GPLv3, in the root of your source "
 "code. Then add another file named COPYING.LESSER and copy the text."
 msgstr ""
+"Diese Lizenz stellt eine Ergänzung zu den Berechtigungen der GNU GPLv3 dar. "
+"Befolgen Sie die Anweisungen zur Anwendung der GNU GPLv3 im Stammverzeichnis "
+"Ihres Quellcodes. Fügen Sie anschließend eine weitere Datei mit dem Namen "
+"„COPYING.LESSER“ hinzu und kopieren Sie den Text hinein."
 
 #: src/license.cpp:244
 #, kde-format
@@ -448,6 +573,15 @@ msgid ""
 "service over a network, the complete source code of the modified version "
 "must be made available."
 msgstr ""
+"Die Rechte im Rahmen dieser strengsten Copyleft-Lizenz sind an die Bedingung "
+"geknüpft, dass der vollständige Quellcode der lizenzierten Werke und aller "
+"Modifikationen – einschließlich größerer Werke, die ein lizenziertes Werk "
+"verwenden – unter derselben Lizenz zur Verfügung gestellt wird. "
+"Urheberrechts- und Lizenzhinweise müssen beibehalten werden. Mitwirkende "
+"gewähren ausdrücklich Patentrechte. Wird eine modifizierte Version zur "
+"Bereitstellung eines Dienstes über ein Netzwerk verwendet, muss der "
+"vollständige Quellcode der modifizierten Version zur Verfügung gestellt "
+"werden."
 
 #: src/license.cpp:247
 #, kde-format
@@ -457,6 +591,10 @@ msgid ""
 "modifications, and larger works may be distributed under different terms and "
 "without source code."
 msgstr ""
+"Eine kurze und einfache, permissive Lizenz, deren Bedingungen lediglich die "
+"Beibehaltung der Urheberrechts- und Lizenzhinweise vorschreiben. Lizenzierte "
+"Werke, Modifikationen und abgeleitete Werke dürfen unter anderen Bedingungen "
+"und ohne Quellcode verbreitet werden."
 
 #: src/license.cpp:250
 #, kde-format
@@ -469,6 +607,14 @@ msgid ""
 "work may be distributed under different terms and without source code for "
 "files added in the larger work."
 msgstr ""
+"Die Rechte im Rahmen dieser schwachen Copyleft-Lizenz sind an die Bedingung "
+"geknüpft, dass der Quellcode der lizenzierten Dateien sowie Änderungen an "
+"diesen Dateien unter derselben Lizenz (oder in bestimmten Fällen unter einer "
+"der GNU-Lizenzen) zur Verfügung gestellt werden. Urheberrechts- und "
+"Lizenzhinweise müssen beibehalten werden. Mitwirkende gewähren ausdrücklich "
+"Patentrechte. Ein größeres Werk, das das lizenzierte Werk nutzt, darf jedoch "
+"unter anderen Bedingungen und ohne Quellcode für die in das größere Werk "
+"eingefügten Dateien verbreitet werden."
 
 #: src/license.cpp:253
 #, kde-format
@@ -476,6 +622,8 @@ msgid ""
 "The easiest license out there. It gives the user permissions to do whatever "
 "they want with your code."
 msgstr ""
+"Die einfachste Lizenz, die es gibt. Sie gewährt dem Nutzer das Recht, mit "
+"Ihrem Code zu tun, was er will."
 
 #: src/license.cpp:256
 #, kde-format
@@ -484,6 +632,9 @@ msgid ""
 "domain. Unlicensed works, modifications, and larger works may be distributed "
 "under different terms and without source code."
 msgstr ""
+"Eine Lizenz ohne jegliche Auflagen, die Werke der Public Domain zuweist. "
+"Nicht lizenzierte Werke, Bearbeitungen und abgeleitete Werke dürfen unter "
+"anderen Bedingungen und ohne Quellcode verbreitet werden."
 
 #: src/license.cpp:257
 #, kde-format
@@ -492,6 +643,9 @@ msgid ""
 "of your source code and copy the text of the license disclaimer into the "
 "file."
 msgstr ""
+"Erstellen Sie eine Textdatei (in der Regel mit dem Namen „UNLICENSE“ oder "
+"„UNLICENSE.txt“) im Stammverzeichnis Ihres Quellcodes und kopieren Sie den "
+"Text des Lizenzhinweises in diese Datei."
 
 #: src/main.cpp:43
 #, kde-format
