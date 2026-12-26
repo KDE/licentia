@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the licentia package.
 #
 # SPDX-FileCopyrightText: 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: licentia\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:54+0000\n"
-"PO-Revision-Date: 2025-02-15 14:08+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -39,7 +40,7 @@ msgstr "Modifikācija"
 #: src/license.cpp:95
 #, kde-format
 msgid "The licensed material may be modified."
-msgstr "Licencēto materiālu drīkst modificēt."
+msgstr "Licencēto materiālu drīkst mainīt."
 
 #: src/license.cpp:99
 #, kde-format
@@ -59,7 +60,7 @@ msgstr "Privātai lietošanai"
 #: src/license.cpp:105
 #, kde-format
 msgid "The licensed material may be used and modified in private."
-msgstr "Licencētos materiālus drīkst lietot un modificēt privāti."
+msgstr "Licencētos materiālus drīkst lietot un mainīt privāti."
 
 #: src/license.cpp:109 src/license.cpp:182
 #, kde-format
@@ -70,7 +71,7 @@ msgstr "Patentu lietošana"
 #, kde-format
 msgid ""
 "The licensed provides and express grant of patent rights from contributors."
-msgstr "Licence sniedz atļauju dalībniekiem izmantot savas patentu tiesības."
+msgstr "Licence paredz, ka dalībnieki tieši piešķir patentu tiesības."
 
 #: src/license.cpp:123
 #, kde-format
@@ -177,7 +178,7 @@ msgstr "Garantijas"
 #: src/license.cpp:173
 #, kde-format
 msgid "This license explicitly states that it does NOT provide any warranty."
-msgstr "Šī licence īpaši norāda, ka tā nesniedz NEKĀDAS garantijas."
+msgstr "Šī licence tieši norāda, ka tā nesniedz NEKĀDAS garantijas."
 
 #: src/license.cpp:177
 #, kde-format
@@ -191,7 +192,7 @@ msgid ""
 "though licenses without such a statement probably do not grant any implicit "
 "trademark rights."
 msgstr ""
-"Šī licence īpaši norāda, ka NEPIEŠĶIR tiesības uz preču zīmi. Lai gan "
+"Šī licence tieši norāda, ka NEPIEŠĶIR tiesības uz preču zīmi. Lai gan "
 "licences bez šāda paziņojuma visdrīzāk arī neļautu izmantot preču zīmes."
 
 #: src/license.cpp:183
@@ -200,7 +201,7 @@ msgid ""
 "This license explicitly states that it does NOT grant any rights in the "
 "patents of contributors."
 msgstr ""
-"Šī licence īpaši norāda, ka NEPIEŠĶIR nekādas tiesības saistībā ar "
+"Šī licence tieši norāda, ka NEPIEŠĶIR nekādas tiesības saistībā ar "
 "dalībnieku patentiem."
 
 #: src/license.cpp:193
@@ -222,8 +223,8 @@ msgid ""
 "in the author."
 msgstr ""
 "„Academic Free License“ ir atvērtā koda licence, kas nepieprasa, lai "
-"atvasināto darbu pirmkods tiktu atklāts. Tā satur īpašas autortiesību un "
-"patentu piešķīrumus, bet preču zīmes rezervē tās autoram."
+"atvasināto darbu pirmkods tiktu atklāts. Tā tieši piešķir autortiesības un "
+"patentu tiesības, bet preču zīmes rezervē tās autoram."
 
 #: src/license.cpp:197
 #, kde-format
@@ -246,10 +247,10 @@ msgid ""
 "Licensed works, modifications, and larger works may be distributed under "
 "different terms and without source code."
 msgstr ""
-"Liberālo licenču pamata noteikums ir saglabāt autortiesības un licences "
-"paziņojumus. Dalībnieki sniedz īpašu atļauju izmantot viņu patentus. "
-"Licencētos darbus, modifikācijas un lielākos darbus drīkst izplatīt arī ar "
-"citu licenci, nesniedzot pirmkodu."
+"Liberāla licence, kuras galvenie noteikumi prasa saglabāt autortiesību un "
+"licences paziņojumus. Dalībnieki tieši piešķir patentu tiesības. Licencētos "
+"darbus, modifikācijas un lielākos darbus drīkst izplatīt arī ar citu "
+"licenci, nesniedzot pirmkodu."
 
 #: src/license.cpp:200 src/license.cpp:218 src/license.cpp:221
 #: src/license.cpp:230 src/license.cpp:233 src/license.cpp:239
@@ -288,7 +289,7 @@ msgid ""
 "copyright notice."
 msgstr ""
 "Pirmkoda mapē izveidojiet teksta datni (parasti tā saucas LICENSE vai "
-"LICENSE.txt) un tajā iekopējiet licences tekstu. Aizvietojiet [year] ar "
+"LICENSE.txt) un tajā iekopējiet licences tekstu. Aizstājiet [year] ar "
 "pašreizējo gadu un [fullname] ar autortiesību turētāju vārdu vai vārdiem. "
 "Varat arī veikt papildu soļus, lai noņemt autortiesību paziņojumu."
 
@@ -314,7 +315,7 @@ msgid ""
 "copyright holders."
 msgstr ""
 "Pirmkoda pamata mapē izveidojiet teksta datni (paraksti tā saucas LICENSE "
-"vai LICENSE.txt) un tajā iekopējiet licences tekstu. Aizvietojiet [year] ar "
+"vai LICENSE.txt) un tajā iekopējiet licences tekstu. Aizstājiet [year] ar "
 "pašreizējo gadu un [fullname] ar autortiesību turētāju vārdu (vai vārdiem)."
 
 #: src/license.cpp:208
@@ -334,7 +335,7 @@ msgid ""
 "A variant of the BSD 3-Clause License that explicitly does not grant any "
 "patent rights."
 msgstr ""
-"„BSD-3 Clause“ licences variants, kas īpaši norāda, ka nepiešķir nekādas "
+"„BSD-3 Clause“ licences variants, kas tieši norāda, ka nepiešķir nekādas "
 "patentu tiesības."
 
 #: src/license.cpp:214
@@ -361,10 +362,10 @@ msgid ""
 "that sponsors this work."
 msgstr ""
 "Pirmkoda pamata mapē izveidojiet teksta datni (paraksti tā saucas LICENSE "
-"vai LICENSE.txt) un tajā iekopējiet licences tekstu. Aizvietojiet [year] ar "
+"vai LICENSE.txt) un tajā iekopējiet licences tekstu. Aizstājiet [year] ar "
 "pašreizējo gadu un [fullname] ar autortiesību turētāju vārdu (vai vārdiem). "
-"Aizvietojiet [project] ar projekta organizāciju, kas darbu ir sponsorējusi, "
-"ja tāda ir."
+"Aizstājiet [project] ar projekta organizāciju, kas darbu ir sponsorējusi, ja "
+"tāda ir."
 
 #: src/license.cpp:217
 #, kde-format
@@ -444,8 +445,8 @@ msgid ""
 msgstr ""
 "Šī ir komerciālai lietošanai draudzīga „copyleft“ licence, kas sniedz "
 "iespēju bināras datnes licencēt komerciāli, sniedz modernu bezatlīdzības "
-"patentu licenci, kā arī saistītajos darbos izmantot cietas licences — "
-"tostarp komerciālas."
+"patentu licenci, kā arī saistītajos darbos izmantot citas licences — tostarp "
+"komerciālas."
 
 #: src/license.cpp:232
 #, kde-format
@@ -471,9 +472,9 @@ msgid ""
 msgstr ""
 "Šīs stiprās „copyleft“ licences noteikumi nosaka, ka visam licencēto darbu "
 "un to modifikāciju pirmkodam ir jābūt pieejamam ar šo pašu licenci, kas "
-"ietver arī lielākos darbus, kas izmanto ar šo licencēto licencētu darbu. Ir "
-"jāsaglabā autortiesības un licences. Dalībnieki piešķir īpašas tiesības "
-"izmantot viņu patentu tiesības."
+"ietver arī lielākos darbus, kas izmanto licencēto darbu. Ir jāsaglabā "
+"autortiesību un licences paziņojumi. Dalībnieki tieši piešķir patentu "
+"tiesības."
 
 #: src/license.cpp:236
 #, kde-format
@@ -511,10 +512,9 @@ msgstr ""
 "Šī „copyleft“ licence nosaka, ka visi ar to licencētie darbi un to "
 "modifikācijas ir jāsniedz kopā ar pilnīgu pirmkodu, kas ir licencēts ar šo "
 "pašu licenci vai „GNU GPLv3“. Ir jāsaglabā visi autortiesību un licences "
-"paziņojumi. Dalībnieki īpaši nodot tiesības izmantot viņu patentu tiesības. "
-"Tomēr lielāks darbs, kas ir veidots caur saskarni, ko nodrošina licencētais "
-"darbs, var tikt izplatīts ar citiem noteikumiem un bez lielākā  darba "
-"pirmkoda."
+"paziņojumi. Dalībnieki tieši piešķir patentu tiesības. Tomēr lielāks darbs, "
+"kas ir veidots caur saskarni, ko nodrošina licencētais darbs, var tikt "
+"izplatīts ar citiem noteikumiem un bez lielākā darba pirmkoda."
 
 #: src/license.cpp:242
 #, kde-format
@@ -542,10 +542,9 @@ msgstr ""
 "Šīs stiprākās „copyleft“ licences atļaujas un noteikumi nosaka, ka licencēto "
 "darbu un modifikāciju (tostarp lielākiem darbiem, kas izmanto licencēto "
 "darbu) pirmkodam ir jābūt pieejamam ar to pašu licenci. Ir jāsaglabā "
-"autortiesību un licences paziņojumi. Dalībnieki īpaši piešķir tiesības "
-"izmantot viņu patentus tiesības. Kad tiek izmantota modificēta versija, lai "
-"nodrošinātu pakalpojumu caur tīklu, ir jābūt pieejamam pilnīgam modificētās "
-"versijas pirmkodam."
+"autortiesību un licences paziņojumi. Dalībnieki tieši piešķir patentu "
+"tiesības. Kad tiek izmantota modificēta versija, lai nodrošinātu pakalpojumu "
+"caur tīklu, ir jābūt pieejamam pilnīgam modificētās versijas pirmkodam."
 
 #: src/license.cpp:247
 #, kde-format
@@ -574,10 +573,10 @@ msgstr ""
 "Šīs vājās „copyleft“ licences noteikumi nosaka, ka licencētajām datnēm un to "
 "modifikācijām ir jābūt pieejamām ar pirmkodu un to pašu licenci (dažos "
 "gadījumos — kādu no GNU licencēm). Ir jāsaglabā autortiesību un licences "
-"paziņojumi. Dalībnieki īpaši piešķirt tiesības izmantot viņu patentu "
-"tiesības. Tomēr lielāki darbi, kas izmanto ar šo licenci licencēto darbu, "
-"var tikt izplatīti ar citiem noteikumiem, kā arī lielākajā darbā "
-"pievienotajām datnēm drīkst nebūt pieejams pirmkods."
+"paziņojumi. Dalībnieki tieši piešķir patentu tiesības. Tomēr lielāki darbi, "
+"kas izmanto ar šo licenci licencēto darbu, var tikt izplatīti ar citiem "
+"noteikumiem, kā arī lielākajā darbā pievienotajām datnēm drīkst nebūt "
+"pieejams pirmkods."
 
 #: src/license.cpp:253
 #, kde-format
